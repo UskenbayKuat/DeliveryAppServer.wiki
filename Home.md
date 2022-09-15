@@ -15,3 +15,5 @@
 * [Xamarin MAUI](Xamarin-MAUI)
 * [PostgreSQL](PostgreSQL)
 * [Docker Compose](Docker-Compose)
+## Анализ проекта
+* [Анализ проекта v1](Анализ проекта v1)
