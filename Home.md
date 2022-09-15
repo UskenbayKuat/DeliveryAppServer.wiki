@@ -1,2 +1,5 @@
-Welcome to the DeliveryAppServer wiki!
-[DeliveryApp_БД.pdf](https://github.com/UskenbayKuat/DeliveryAppServer/files/9572303/DeliveryApp_.pdf)
+## Проектная документация
+
+* [Диаграмма активности](Диаграмма-активности)
+* [Дорожная карта v1](Дорожная-карта-v1)
+* [Схема базы данных](Схема-базы-данных)
